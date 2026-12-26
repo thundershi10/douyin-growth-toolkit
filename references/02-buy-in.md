@@ -1,4 +1,4 @@
-# 2 仟传｜购因（BUY-IN）
+# 2 购因（BUY-IN）
 
 （douyin-growth-toolkit 的参考文件。正文里提到的「第N节」「0.x」，按 SKILL.md 的文件地图找对应文件。）
 

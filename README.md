@@ -49,7 +49,7 @@ Claude Code：把本仓库克隆成 `~/.claude/skills/douyin-growth-toolkit`（�
 
 哪些套餐能上传技能，来自第三方教程；OpenAI 的文档只写了技能可以在桌面端、Codex CLI 和 IDE 插件里用。
 
-### WorkBuddy（腾讯）
+### WorkBuddy
 
 1. 下载 `douyin-growth-toolkit.zip`。
 2. 左侧栏「专家·技能·连接器」› 顶部「技能」› 「+ 添加技能」› 「上传技能」，把压缩包拖进「导入技能」弹窗。
@@ -65,7 +65,7 @@ Claude Code：把本仓库克隆成 `~/.claude/skills/douyin-growth-toolkit`（�
 
 支持 `SKILL.md` 的工具（Cursor、Trae 等）按它自己的技能目录放这个文件夹。不支持的，用 `douyin-growth-toolkit-full.md`。
 
-官方说明：[Claude](https://claude.com/docs/skills/how-to)、[Claude Code](https://code.claude.com/docs/en/skills)、[ChatGPT 与 Codex](https://learn.chatgpt.com/docs/build-skills)、[豆包工作](https://www.doubao.com/work/docs/zh-cn/articles/081010973544-skills)。WorkBuddy 的步骤来自[腾讯云开发者社区的教程](https://developer.cloud.tencent.com/article/2813417)。
+官方说明：[Claude](https://claude.com/docs/skills/how-to)、[Claude Code](https://code.claude.com/docs/en/skills)、[ChatGPT 与 Codex](https://learn.chatgpt.com/docs/build-skills)、[豆包工作](https://www.doubao.com/work/docs/zh-cn/articles/081010973544-skills)。WorkBuddy 的步骤来自[社区教程](https://developer.cloud.tencent.com/article/2813417)。
 
 ## 怎么用
 
@@ -73,7 +73,7 @@ Claude Code：把本仓库克隆成 `~/.claude/skills/douyin-growth-toolkit`（�
 
 ## 说明
 
-- 方法整理自 2026-12-25「双引擎·年终爆单局｜A7 快消/耐消品星沙龙」8 家服务商的分享，各家的方法都署了名；公开版不含各家的案例数字和客户品牌名。
+- 方法整理自 2026 年 12 月一场抖音服务商沙龙上 8 家服务商的分享。公开版隐去了各家公司名、案例数字和客户品牌名，用「洗选方」「阈值方」这样的叫法指代讲这件武器的那家。
 - 这是试点版：七件武器来自服务商自述的成功案例，六道关的组合还没有在真实客户身上完整跑过。
 - 平台的产品名称、入口和口径变得快，写进方案之前请核对现行规则。
 - 内容是个人整理，不代表任何公司的立场。
