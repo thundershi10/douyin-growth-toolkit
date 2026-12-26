@@ -1,4 +1,4 @@
-# 1 WPP Media｜校准（主线）
+# 1 校准（主线）
 
 （douyin-growth-toolkit 的参考文件。正文里提到的「第N节」「0.x」，按 SKILL.md 的文件地图找对应文件。）
 
